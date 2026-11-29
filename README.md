@@ -69,6 +69,7 @@ outputs.tf        — API endpoint, CloudFront domains, website URL
 GitHub Actions workflow (`.github/workflows/runworkflow.yml`):
 
 - Triggered on push to `main`
-- Uses `actions/checkout@v4` and `hashicorp/setup-terraform@v3`
+- Uses `actions/checkout@v7` and `hashicorp/setup-terraform@v4`
+- `GITHUB_TOKEN` scoped to `contents: read`; checkout runs with `persist-credentials: false`
 - S3 sync via `aws s3 sync` in a `run:` step, using the AWS CLI preinstalled on the runner
 - AWS credentials passed via repository secrets

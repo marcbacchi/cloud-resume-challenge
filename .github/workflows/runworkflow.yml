@@ -4,6 +4,11 @@ on:
     branches:
       - main
 
+# Least privilege: no job needs to write to the repo. AWS access comes from
+# secrets, not GITHUB_TOKEN.
+permissions:
+  contents: read
+
 jobs:
   terraform:
     name: Terraform Infrastructure
@@ -12,9 +17,11 @@ jobs:
       AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
       AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
-      - uses: hashicorp/setup-terraform@v3
+      - uses: hashicorp/setup-terraform@v4
         with:
           terraform_version: "~> 1.10.0"
 
@@ -35,12 +42,17 @@ jobs:
       AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
       AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
       AWS_REGION: us-east-1
+      # Not a secret: the bucket is the public site origin, resolvable from DNS.
+      # Kept in plain text so sync output stays readable in the logs.
+      AWS_S3_BUCKET: www.marcbacchi.dev
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Sync resume-site to S3
         run: |
-          aws s3 sync resume-site "s3://${{ secrets.AWS_S3_BUCKET }}/" \
+          aws s3 sync resume-site "s3://$AWS_S3_BUCKET/" \
             --acl public-read \
             --follow-symlinks \
             --delete \
