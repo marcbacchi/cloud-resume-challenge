@@ -23,7 +23,7 @@
     <div class="upper_container">
       <div class="name_info">
         <h1 class="name">Marc Bacchi</h1>
-        <h2 class="title">Cloud Infrastructure | DevOps | Site Reliability</h2>
+        <h2 class="title">Cloud Infrastructure Engineer | AWS | Kubernetes (EKS) | Terraform</h2>
         <h3 class="contact_info">Phoenix, Arizona | bacchimarc@pm.me</h3>
       </div>
     </div>
@@ -36,8 +36,7 @@
               <h2>Summary</h2>
           </div>
           <div class="summary_block">
-              <p class="summary_description">Cloud infrastructure engineer with 4+ years running production AWS and Kubernetes platforms, most recently a fleet of about 50 EKS clusters shared by development teams across five environments. I keep platforms current, stable, and fully defined in Terraform, from cluster upgrades and add-ons to traffic routing and on-call incident response, and I work closely with developers to turn their application needs into reliable infrastructure.</p>
-              <p class="summary_description">Earlier years in application support and technical analysis shaped the troubleshooting-first approach that still guides how I work.</p>
+              <p class="summary_description">Cloud Infrastructure Engineer with over 4 years supporting production AWS and Kubernetes environments: 30+ EKS clusters across five environments in a 200+ account AWS Organization. Experienced in Terraform, Flux-based GitOps, EKS upgrades, cross-account networking, and on-call support. Brings 12+ years in technology, including application support, technical analysis, and program management, that shaped a troubleshooting-first approach and a clear understanding of how infrastructure decisions affect development teams and business stakeholders.</p>
           </div>
       </div>
         <div class="work_experience">
@@ -45,53 +44,59 @@
             <h2>Professional Experience</h2>
           </div>
           <div class="work_experience_role">
-            <h3 class="work_title">Cloud Infrastructure Engineer <span class='company'>| REPAY (May 2022 - June 2026)</span></h3>
-            <p class="work_description"><em>Titled "Associate DevOps Engineer" from May 2022 to Dec 2022; same role and responsibilities throughout.</em></p>
-            <p class="work_description">- Maintained around 50 EKS clusters across five environments, upgrading control planes and worker nodes and keeping add-ons such as cert-manager and ExternalDNS current.</p>
-            <p class="work_description">- Managed all infrastructure as code with Terraform and Flux (GitOps), keeping changes in the repo rather than making manual edits.</p>
-            <p class="work_description">- Worked daily with Gloo Edge, troubleshooting upstreams and virtual services and cleaning up routes left behind when teams removed their apps.</p>
-            <p class="work_description">- Found and fixed poorly performing nodes and workloads, and shared a 1-in-6-week on-call rotation, recovering stuck Flux syncs and failing pods or EC2 instances.</p>
-            <p class="work_description">- Supported Splunk as the platform's observability tool, maintaining its forwarders and collectors, and built an AWS Glue ETL pipeline that prepared S3 website performance data for Splunk Cloud.</p>
-            <p class="work_description">- Partnered with development teams to design the AWS and Kubernetes setup their applications needed.</p>
+            <h3 class="work_title">Cloud Infrastructure Engineer <span class='company'>| REPAY (Dec 2022 – Jun 2026)</span></h3>
+            <p class="work_description"><em>Associate DevOps Engineer (May 2022 – Dec 2022)</em></p>
+            <p class="work_description">- Maintained 30+ Amazon EKS clusters across five environments (dev, UAT, org, sandbox, prod), including dedicated Databricks and data team clusters, along with core platform components: Gloo Edge routing (upstreams, virtual services, stale-route cleanup) and Splunk forwarders and collectors.</p>
+            <p class="work_description">- Co-owned the EKS upgrade lifecycle with one other engineer through 5–6 Kubernetes version cycles: reviewed ~15 add-ons against compatibility matrices, compared old and new Helm charts to preserve custom configuration, and executed add-on, control plane, and worker node upgrades in after-hours change windows.</p>
+            <p class="work_description">- Managed infrastructure as code with Terraform and Flux (GitOps), including Transit Gateway routes and VPC endpoint configuration that connected new applications to the databases and services they depended on across a 200+ account AWS Organization.</p>
+            <p class="work_description">- Provided AWS and Kubernetes administrative support to 5–8 application teams, QA, and the platform team, handling IAM, SSM Parameter Store, Secrets Manager, ECR, and Auto Scaling requests, and troubleshooting Jenkins pipeline runs blocked by stale Terraform state locks.</p>
+            <p class="work_description">- Served in a 1-in-6-week on-call rotation, joining application teams’ release calls to resolve deployment blockers such as stuck Flux syncs, unsynced secrets, and pods or EC2 instances needing recovery; opened and managed AWS Support cases when needed.</p>
+            <p class="work_description">- Built an event-driven AWS Glue ETL job that parsed and enriched daily website-performance files as they landed in S3 (triggered via SNS/SQS) and fed the cleaned output into Splunk Cloud for the dashboards behind the Engineering VP’s site-performance reporting.</p>
           </div>
 
           <div class="work_experience_role">
             <br />
-            <h3 class="work_title">Systems Analyst <span class='company'>| Silicon Valley Bank (Jun 2021 - Dec 2021)</span></h3>
-            <p class="work_description">- Led an initiative to improve a critical batch application, reducing nightly processing time by over 75%.</p>
-            <p class="work_description">- Partnered with business stakeholders and developers to build out vendor and internally developed software systems.</p>
-            <p class="work_description">- Troubleshot issues in data and application layers, identified root causes, and coordinated team efforts to resolve and deploy fixes efficiently.</p>
+            <h3 class="work_title">Systems Analyst <span class='company'>| Silicon Valley Bank (Jun 2021 – Dec 2021)</span></h3>
+            <p class="work_description">- Led an initiative to improve a critical batch application, cutting nightly processing time by over 75%.</p>
+            <p class="work_description">- Troubleshot data- and application-layer issues in vendor and internally developed systems, identified root causes, and coordinated fixes and deployments with developers and business stakeholders.</p>
           </div>
 
           <div class="work_experience_role">
             <br />
-            <h3 class="work_title">Technical Program Manager <span class='company'>| Choice Hotels Intl (Feb 2020 - Feb 2021)</span></h3>
-            <p class="work_description">- Consulted on a large initiative to onboard new partner vendors, driving loyalty program features and improved member value.</p>
-            <p class="work_description">- Led requirements gathering and development backlog management, maintaining and prioritizing development requests.</p>
-            <p class="work_description">- Collaborated closely with the Product Manager to guide small enhancements and support development teams, with daily use of Jira, dashboards, and leadership reporting tools.</p>
+            <h3 class="work_title">Technical Program Manager <span class='company'>| Choice Hotels International (Feb 2020 – Feb 2021)</span></h3>
+            <p class="work_description">- Managed requirements and the development backlog for the team that owned the company’s loyalty-points platform, including onboarding new redemption partners and integrating their systems into daily points-redemption processing.</p>
+            <p class="work_description">- Investigated loyalty batch-processing and member point-balance issues escalated by VP- and C-level leaders, coordinating fixes with developers.</p>
+            <p class="work_description">- Partnered with the Product Manager on enhancements and leadership reporting, using Jira and dashboards daily.</p>
           </div>
 
           <div class="work_experience_role">
             <br />
-            <h3 class="work_title">Sr Application Analyst <span class='company'>| Petsmart (Mar 2019 - Feb 2020)</span></h3>
-            <p class="work_description">- Served as primary analyst on a project implementing an automated service appointment reminder system, reducing labor costs and increasing revenue by over $3MM annually.</p>
-            <p class="work_description">- Served as one of the lead Application Analysts troubleshooting issues with a newly custom-built Salesforce-based service tracking system used by over 1,600 global stores, working closely with engineers and the business to drive and report on success metrics.</p>
-            <p class="work_description">- Transitioned into a Software Engineer role upon project completion, recognized by leadership as a strong technical contributor and problem solver.</p>
+            <h3 class="work_title">Software Engineer <span class='company'>| PetSmart (Mar 2019 – Feb 2020)</span></h3>
+            <p class="work_description"><em>Sr. Application Analyst</em></p>
+            <p class="work_description">- Served as primary analyst on an automated grooming-appointment reminder system that reduced missed appointments and replaced manual reminder calls across stores; the project team estimated $3M+ in annual revenue recovered.</p>
+            <p class="work_description">- Troubleshot a custom Salesforce-based service tracking system used by 1,600+ stores as one of its lead analysts, working with engineers and the business to report on success metrics.</p>
+            <p class="work_description">- As Software Engineer, implemented location-based logic in the POS receipt system so Puerto Rico stores printed a region-specific tax line.</p>
           </div>
-
           <div class="work_experience_role">
             <br />
-            <h3 class="work_title">Technical Analyst <span class='company'>| Choice Hotels Intl (Mar 2017 - Mar 2019)</span></h3>
-            <p class="work_description">- Monitored and analyzed data to resolve day-to-day technical problems using toolsets like Kibana, Grafana, and other log analysis tools, including raw Apache web server and Linux system logs.</p>
-            <p class="work_description">- Directly supported the development team by triaging and prioritizing incoming work requests and break-fix issues, coordinating what needed to be resolved by developers. Embedded within a scrum team as the primary contact for development intake across the organization.</p>
+            <h3 class="work_title">Technical Analyst <span class='company'>| Choice Hotels International (Mar 2017 – Mar 2019)</span></h3>
+            <p class="work_description">- Analyzed logs and monitoring data (Kibana, Grafana, Apache web server and Linux system logs) to resolve day-to-day production issues.</p>
+            <p class="work_description">- Triaged and prioritized incoming requests and break-fix issues as the primary development intake contact for a scrum team.</p>
           </div>
-
           <div class="work_experience_role">
             <br />
-            <h3 class="work_title">Enterprise Application Support Engineer <span class='company'>| Choice Hotels Intl (Nov 2014 - Mar 2017)</span></h3>
-            <p class="work_description">- Served as first contact for troubleshooting most applications in the company ecosystem, escalating findings to the development team with recommendations for resolution.</p>
-            <p class="work_description">- Supported hundreds of systems across over 40 applications, troubleshooting performance and data issues.</p>
-            <p class="work_description">- Helped build a new support team through interviewing and assessing technical aptitude, then trained and mentored team members in Linux, databases, APIs, and ticketing systems.</p>
+            <h3 class="work_title">Enterprise Application Support Engineer <span class='company'>| Choice Hotels International (Nov 2014 – Mar 2017)</span></h3>
+            <p class="work_description">- Acted as first point of contact for troubleshooting 40+ applications and hundreds of supporting systems, escalating findings to development with recommended resolutions.</p>
+            <p class="work_description">- Helped build a new support team by interviewing and assessing candidates, then trained and mentored members in Linux, databases, APIs, and ticketing systems.</p>
+          </div>
+        </div>
+        <div class="certifications education">
+          <div class="education_header">
+            <h2>Certifications</h2>
+          </div>
+          <div class="education_title">
+            <h3 class="education_title_item">AWS Certified Solutions Architect – Associate <span class='education_date'>| In progress, target Q1 2027</span></h3>
+            <h3 class="education_title_item">AWS Certified Cloud Practitioner <span class='education_date'>| Earned Nov 2021; renewal target Jan 2027</span></h3>
           </div>
         </div>
           <div class="projects">
@@ -100,8 +105,7 @@
               </div>
               <div class="project_title">
                   <h3 class="project_title_item">Cloud Resume Challenge <span class='project_date'>| Feb 2022</span></h3>
-                  <p class="project_description">Built this static website involving many AWS services. See Github repo for diagrams and code base.</p>
-                  <p class="project_description">Infrastructure is managed with Terraform (IaC), and deployments are automated via GitHub Actions CI/CD, triggered on pull request merges to main branch. Cypress handles testing for HTML/CSS integrity and URL liveness.</p>
+                  <p class="project_description">Built a static resume website using multiple AWS services, with infrastructure defined in Terraform, deployments automated through GitHub Actions on merges to main, and Cypress tests for HTML/CSS integrity and URL availability.</p>
                   <p class="project_description">
                       Browse the code in my <a href="https://github.com/marcbacchi/cloud-resume-challenge" target="_blank">GitHub Repo</a>,
                       or learn about the challenge itself on the <a href="https://cloudresumechallenge.dev/docs/the-challenge/aws/" target="_blank">Cloud Resume Challenge</a> website.
@@ -113,8 +117,7 @@
             <h2>Education</h2>
           </div>
           <div class="education_title">
-            <h3 class="education_title_item">Bachelor of Science | Information Technology <span class='education_date'>University of Phoenix</span></h3>
-            <p class="education_description">- Graduated with Honors | July 2012</p>
+            <h3 class="education_title_item">Bachelor of Science, Information Technology, with Honors <span class='education_date'>| University of Phoenix (Jul 2012)</span></h3>
           </div>
         </div>
       </div>
@@ -123,16 +126,39 @@
           <div class="skills_header">
             <h2>Skills</h2>
           </div>
+          <h3>Cloud (AWS)</h3>
           <ul class="skills_list">
-            <li>AWS | Terraform</li>
-            <li>Kubernetes | EKS</li>
-            <li>Docker | Containers</li>
-            <li>CI/CD | GitHub Actions</li>
-            <li>Jenkins</li>
-            <li>Site Reliability</li>
-            <li>Git | GitHub</li>
-            <li>Linux | Bash</li>
-            <li>YAML | Helm</li>
+            <li>EKS | EC2 | IAM | VPC</li>
+            <li>Transit Gateway</li>
+            <li>VPC Endpoints | Route 53</li>
+            <li>S3 | Auto Scaling | ECR</li>
+            <li>SSM Parameter Store</li>
+            <li>Secrets Manager</li>
+            <li>Glue | SNS/SQS</li>
+            <li>CloudWatch | CloudTrail</li>
+            <li>Organizations</li>
+          </ul>
+          <h3>Kubernetes &amp; Containers</h3>
+          <ul class="skills_list">
+            <li>EKS Operations &amp; Upgrades</li>
+            <li>Helm | Flux (GitOps)</li>
+            <li>Gloo Edge | cert-manager</li>
+            <li>ExternalDNS</li>
+            <li>Docker (Dockerfile updates)</li>
+          </ul>
+          <h3>Infrastructure as Code &amp; CI/CD</h3>
+          <ul class="skills_list">
+            <li>Terraform</li>
+            <li>(S3/DynamoDB remote state)</li>
+            <li>Git | GitHub | Jenkins</li>
+          </ul>
+          <h3>Observability</h3>
+          <ul class="skills_list">
+            <li>Splunk | Splunk Cloud</li>
+          </ul>
+          <h3>OS &amp; Scripting</h3>
+          <ul class="skills_list">
+            <li>Linux | Bash | YAML</li>
           </ul>
         </div>
         <div class="credential_badge">

@@ -130,6 +130,11 @@ html *{
     text-align: center;
     font-size: 36px;
 }
+.skills_header h2,
+.skills_section h3{
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
 .skills_list{
     list-style: none;
     padding: 0;
