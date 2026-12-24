@@ -75,7 +75,7 @@ html *{
     font-size: 36px;
 }
 .project_title h3{
-    font-size: 20px;
+    font-size: 22px;
 }
 .project_title p{
     font-size: 15px;
@@ -130,7 +130,6 @@ html *{
     text-align: center;
     font-size: 36px;
 }
-.skills_header h2,
 .skills_section h3{
     text-decoration: underline;
     text-underline-offset: 4px;
